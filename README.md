@@ -1,7 +1,7 @@
 A simple and responsive property-rental web app built using React + Vite, where users can browse houses, view details, and navigate through multiple pages.
 The goal of this project was to learn component-driven UI, state management, and clean project structuring.
 
-👉 Live Demo:private-propertyrental.netlify.app
+👉 Live Demo:https://private-propertyrental.netlify.app/
 
 📌 About the Project
 
